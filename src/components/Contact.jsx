@@ -313,7 +313,7 @@ function Contact() {
                 },
                 {
                   name: "LinkedIn",
-                  link: "https://linkedin.com/in/YOUR-LINKEDIN-USERNAME", // 🔁 Replace this
+                  link: "https://www.linkedin.com/in/josymoljoshy", // 🔁 Replace this
                 },
                 {
                   name: "Mail",

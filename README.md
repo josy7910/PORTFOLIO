@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my projects, skills, experience, and certifications as a Data Science and ML graduate.
 
-**Live site:** [ADD YOUR LIVE LINK HERE](https://your-site-link)
+**Live site:** https://josy-portfolio.netlify.app/
 
 ## Features
 

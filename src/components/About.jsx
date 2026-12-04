@@ -96,38 +96,44 @@ function About() {
         >
 
           <p>
-            I'm Josy Mol J, a B.Tech Computer Science &
-            Engineering (Data Science) student passionate
-            about Artificial Intelligence, Machine Learning,
-            and intelligent software systems.
+            I'm Josy Mol J, a Computer Science & Engineering
+            (Data Science) graduate from Garden City University,
+            Bengaluru, passionate about data science, machine
+            learning, and building AI-driven systems that turn
+            data into decisions.
           </p>
 
           <p>
-            My experience includes developing predictive
-            maintenance systems, AI-powered quality inspection
-            applications, and GNSS data analysis tools
-            through internships and real-world technical projects.
+            During my Data Science & ML internship at Zaalima
+            Development Pvt. Ltd., I built FactoryGuard-AI, a
+            predictive maintenance system that uses a Random Forest
+            model to predict CNC machine failures from sensor data,
+            with SHAP explainability in a Streamlit dashboard. At
+            Elena Geo Tech, I automated GNSS survey data processing
+            in Python and built a PyQt5 analyzer for positioning metrics.
           </p>
 
           <p>
-            During my internship at Zaalima Development Pvt. Ltd.,
-            I worked on FactoryGuard-AI,
-            a predictive maintenance platform using LightGBM
-            and industrial sensor streams to predict CNC machine failures.
+            Beyond internships, I've built SentimentEdge, a stock
+            sentiment dashboard powered by FinBERT, a Market Basket
+            Analysis app that mines association rules from 38,765
+            grocery transactions, and VisionSpec QC, a computer
+            vision system for automated defect detection using
+            ResNet50 and MobileNetV2.
           </p>
 
           <p>
-            I also developed computer vision solutions using OpenCV,
-            ResNet50, and deep learning models for automated defect detection,
-            along with desktop applications for GNSS/NMEA data processing
-            and positional accuracy analysis.
+            I also designed and launched the official website for
+            a precision CNC machining company in Bengaluru on a
+            custom domain, so I'm comfortable taking work from idea
+            to deployment.
           </p>
 
           <p>
-            My technical interests include Machine Learning,
-            Computer Vision, Predictive Analytics,
-            Industrial AI systems, Data Visualization,
-            and modern full-stack development.
+            My interests include Machine Learning, NLP, Computer
+            Vision, Predictive Analytics, Data Visualization, and
+            automation. I'm open to Data Science and ML opportunities
+            where I can keep learning and build things that people use.
           </p>
 
         </div>

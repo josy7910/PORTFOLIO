@@ -1,7 +1,7 @@
 import { motion } from "framer-motion"
 import Background3D from "./Background3D"
 import FloatingCard from "./FloatingCard"
-import bgImage from "../assets/background.jpeg"
+import bgImage from "../assets/Background.jpeg"
 
 function Hero() {
   return (
